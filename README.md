@@ -23,7 +23,7 @@ This repository contains a practice based framework describing how execution rhy
 
 ## How to cite
 
-<!-- Vervang deze regel door de exacte "Cite as"-tekst van je Zenodo-record -->
+Verberne, P. H., & VMA Digital. (2026). *Execution Breakdown in Digital Growth* (Version v.1.0.1) [Report]. Zenodo. https://doi.org/10.5281/zenodo.18164748
 
 ## License
 
